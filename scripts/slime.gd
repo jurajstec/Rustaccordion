@@ -23,3 +23,7 @@ func _process(delta):
 
 	elif position.x <= start_position - patrol_distance:
 		direction = 1
+
+
+func _on_damage_area_body_entered(body: Node2D) -> void:
+	pass # Replace with function body.
