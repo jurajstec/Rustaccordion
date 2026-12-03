@@ -67,9 +67,9 @@ shape = SubResource("WorldBoundaryShape2D_xlapc")
 
 [node name="HealthBar" parent="CanvasLayer" unique_id=1385275340 instance=ExtResource("2_iywne")]
 anchors_preset = -1
-offset_left = 836.0
+offset_left = 462.0
 offset_top = 608.0
-offset_right = 1136.0
+offset_right = 762.0
 offset_bottom = 633.0
 
 [node name="Slime" parent="." unique_id=696759181 instance=ExtResource("6_p57ef")]

@@ -1,7 +1,6 @@
-
 extends CharacterBody2D
 
-
+@onready var timer: Timer = $Timer #timer declaration
 const SPEED = 280.0 # Horizontal movement speed
 const ASCEND_SPEED = 300.0 # Maximum upward flight speed
 @export var deceleration = 500.0 # How quickly the player slows down horizontally
@@ -17,7 +16,7 @@ const AIR_BOOST_COST = 0.10
 @export var max_energy: float = 1.3 
 @export var recharge_speed: float = 4.5 
 var energy_left: float 
-@export var max_health: float = 100.0
+@export var max_health: float = 6.0
 var health: float
 var displayed_health: float 
 @export var health_bar_speed: float = 100.0
@@ -123,8 +122,8 @@ func _physics_process(delta: float) -> void:
 	else: velocity.x = move_toward(velocity.x, 0, deceleration/1.5 * delta)
 		
 		
-	if Input.is_action_just_pressed("ui_accept"):
-		take_damage(10.0)
+	#if Input.is_action_just_pressed("ui_accept"):
+		#take_damage(1.0)
 	
 	#sync stamina with the UI bar
 	stamina_bar.value = energy_left
@@ -144,9 +143,13 @@ func _physics_process(delta: float) -> void:
 	#apply
 	move_and_slide()
 
-func take_damage(amount: float) -> void:
+func take_damage(amount: float) -> void: #this makes the player take damage
 		health = maxf(health - amount, 0.0)
 		health_bar.value = health
 		
-
-	
+		if health == 0:
+			timer.start()
+			
+func _on_timer_timeout() -> void:
+	print("timer done")
+	get_tree().reload_current_scene()

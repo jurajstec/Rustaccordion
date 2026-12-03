@@ -27,6 +27,8 @@ corner_radius_bottom_left = 2
 z_index = 5
 collision_layer = 2
 script = ExtResource("1_g2els")
+max_health = 100.0
+health_bar_speed = 250.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1523803059]
 texture = ExtResource("1_3vyb7")
@@ -61,3 +63,7 @@ z_index = -1
 position = Vector2(-1.5, -0.49999905)
 scale = Vector2(0.3046875, 0.6328125)
 texture = ExtResource("1_3vyb7")
+
+[node name="Timer" type="Timer" parent="." unique_id=1189983310]
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
