@@ -27,6 +27,7 @@ project/assembly_name="Rustaccordion"
 [global_group]
 
 player=""
+enemy=""
 
 [input]
 
