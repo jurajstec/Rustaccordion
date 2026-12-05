@@ -1,0 +1,188 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="640" y1="0" x2="640" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b1b1b"/>
+      <stop offset="0.48" stop-color="#0b0b0b"/>
+      <stop offset="1" stop-color="#030303"/>
+    </linearGradient>
+    <radialGradient id="opening" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#4a4a4a" stop-opacity="0.62"/>
+      <stop offset="0.48" stop-color="#1e1e1e" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#000000" stop-opacity="0.55"/>
+      <stop offset="0.22" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="topfade" x1="640" y1="0" x2="640" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#000000" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="edges" cx="50%" cy="48%" r="72%">
+      <stop offset="0.42" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.88"/>
+    </radialGradient>
+    <linearGradient id="drift" x1="640" y1="620" x2="640" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f2f2f2"/>
+      <stop offset="1" stop-color="#c7c7c7"/>
+    </linearGradient>
+    <linearGradient id="drift2" x1="640" y1="640" x2="640" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e4e4e4"/>
+      <stop offset="1" stop-color="#a8a8a8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep cave darkness -->
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <!-- Light spilling in from the distant tunnel -->
+  <ellipse cx="640" cy="418" rx="472" ry="378" fill="url(#opening)"/>
+  <ellipse cx="640" cy="430" rx="348" ry="286" fill="#101010" opacity="0.88"/>
+  <ellipse cx="640" cy="452" rx="232" ry="202" fill="#070707" opacity="0.92"/>
+  <path d="M392 700C392 522 502 402 640 402C778 402 888 522 888 700" stroke="#5c5c5c" stroke-width="5" opacity="0.22"/>
+  <path d="M326 700C326 486 452 342 640 342C828 342 954 486 954 700" stroke="#707070" stroke-width="4" opacity="0.14"/>
+  <path d="M268 700C268 458 422 296 640 296C858 296 1012 458 1012 700" stroke="#8a8a8a" stroke-width="3" opacity="0.08"/>
+
+  <!-- Faint moonlight shaft -->
+  <path d="M536 0H704L828 566L552 566Z" fill="#ffffff" opacity="0.028"/>
+
+  <!-- Ceiling rock mass -->
+  <path d="M0 0H1280V86L1236 112L1188 72L1140 128L1080 84L1028 142L972 90L918 138L852 84L792 132L724 78L660 130L596 82L534 140L470 88L410 132L346 80L286 136L224 82L164 124L104 78L52 118L0 88Z" fill="#090909"/>
+  <path d="M0 88L52 118L104 78L164 124L224 82L286 136L346 80L410 132L470 88L534 140L596 82L660 130L724 78L792 132L852 84L918 138L972 90L1028 142L1080 84L1140 128L1188 72L1236 112L1280 86" stroke="#343434" stroke-width="2.5" opacity="0.7"/>
+
+  <!-- Stalactites -->
+  <g fill="#0b0b0b">
+    <path d="M250 108L294 108L276 220Z"/>
+    <path d="M348 132L386 132L368 196Z"/>
+    <path d="M456 98L500 98L482 262Z"/>
+    <path d="M576 128L612 128L596 214Z"/>
+    <path d="M700 86L742 86L722 240Z"/>
+    <path d="M816 126L852 126L836 200Z"/>
+    <path d="M924 96L968 96L948 272Z"/>
+    <path d="M1034 130L1070 130L1052 212Z"/>
+  </g>
+  <g fill="#8e8e8e" opacity="0.42">
+    <path d="M298 96L304 96L301 178Z"/>
+    <path d="M402 118L407 118L404 156Z"/>
+    <path d="M512 82L519 82L515 190Z"/>
+    <path d="M648 100L653 100L650 150Z"/>
+    <path d="M764 80L772 80L768 206Z"/>
+    <path d="M878 112L883 112L880 158Z"/>
+    <path d="M992 90L1000 90L996 214Z"/>
+    <path d="M1098 118L1103 118L1100 160Z"/>
+  </g>
+
+  <!-- Left cave wall -->
+  <path d="M0 0H236L214 62L252 118L198 182L238 246L182 314L226 386L168 456L210 528L154 600L192 664L142 720H0Z" fill="#0c0c0c"/>
+  <g opacity="0.9">
+    <path d="M0 0H236L214 62L150 70L122 0Z" fill="#141414"/>
+    <path d="M150 70L214 62L252 118L198 182L152 148Z" fill="#101010"/>
+    <path d="M152 148L198 182L238 246L182 314L138 264Z" fill="#161616"/>
+    <path d="M138 264L182 314L226 386L168 456L124 398Z" fill="#0f0f0f"/>
+    <path d="M124 398L168 456L210 528L154 600L104 532Z" fill="#171717"/>
+    <path d="M104 532L154 600L192 664L142 720L78 656Z" fill="#111111"/>
+  </g>
+  <path d="M236 0L214 62L252 118L198 182L238 246L182 314L226 386L168 456L210 528L154 600L192 664L142 720" stroke="#5f5f5f" stroke-width="4" opacity="0.6"/>
+  <path d="M236 0L214 62L252 118L198 182L238 246L182 314L226 386L168 456L210 528L154 600L192 664L142 720" stroke="#8a8a8a" stroke-width="1.4" opacity="0.3"/>
+  <g fill="none" stroke="#d8d8d8" stroke-width="3" stroke-linecap="round" opacity="0.45">
+    <path d="M202 178C214 172 226 174 238 180"/>
+    <path d="M186 310C198 304 212 306 226 312"/>
+    <path d="M172 452C184 446 198 448 210 454"/>
+    <path d="M158 596C170 590 184 592 196 598"/>
+  </g>
+  <path d="M214 62L154 84M198 182L126 206M182 314L112 332M168 456L88 472M154 600L76 614M192 664L120 684" stroke="#2a2a2a" stroke-width="2" opacity="0.9"/>
+  <path d="M252 118L300 140M238 246L302 268M226 386L288 404M210 528L278 544M192 664L250 680" stroke="#232323" stroke-width="2" opacity="0.8"/>
+
+  <!-- Right cave wall -->
+  <path d="M1280 0H1044L1066 62L1028 118L1082 182L1042 246L1098 314L1054 386L1112 456L1070 528L1126 600L1088 664L1138 720H1280Z" fill="#0c0c0c"/>
+  <g opacity="0.9">
+    <path d="M1280 0H1044L1066 62L1130 70L1158 0Z" fill="#141414"/>
+    <path d="M1130 70L1066 62L1028 118L1082 182L1128 148Z" fill="#101010"/>
+    <path d="M1128 148L1082 182L1042 246L1098 314L1142 264Z" fill="#161616"/>
+    <path d="M1142 264L1098 314L1054 386L1112 456L1156 398Z" fill="#0f0f0f"/>
+    <path d="M1156 398L1112 456L1070 528L1126 600L1176 532Z" fill="#171717"/>
+    <path d="M1176 532L1126 600L1088 664L1138 720L1202 656Z" fill="#111111"/>
+  </g>
+  <path d="M1044 0L1066 62L1028 118L1082 182L1042 246L1098 314L1054 386L1112 456L1070 528L1126 600L1088 664L1138 720" stroke="#5f5f5f" stroke-width="4" opacity="0.6"/>
+  <path d="M1044 0L1066 62L1028 118L1082 182L1042 246L1098 314L1054 386L1112 456L1070 528L1126 600L1088 664L1138 720" stroke="#8a8a8a" stroke-width="1.4" opacity="0.3"/>
+  <g fill="none" stroke="#d8d8d8" stroke-width="3" stroke-linecap="round" opacity="0.45">
+    <path d="M1078 178C1090 172 1102 172 1114 178"/>
+    <path d="M1054 310C1066 304 1080 304 1094 310"/>
+    <path d="M1068 452C1080 446 1094 446 1108 452"/>
+    <path d="M1084 596C1096 590 1110 590 1122 596"/>
+  </g>
+  <path d="M1066 62L1126 84M1082 182L1154 206M1098 314L1168 332M1112 456L1192 472M1126 600L1204 614M1088 664L1160 684" stroke="#2a2a2a" stroke-width="2" opacity="0.9"/>
+  <path d="M1028 118L980 140M1042 246L978 268M1054 386L992 404M1070 528L1002 544M1088 664L1030 680" stroke="#232323" stroke-width="2" opacity="0.8"/>
+
+  <!-- Snow banks receding into the tunnel -->
+  <path d="M0 596C90 570 170 584 268 606C372 630 456 598 556 594C666 590 750 620 858 614C976 608 1088 578 1180 588C1224 593 1256 600 1280 607V720H0Z" fill="#4b4b4b" opacity="0.5"/>
+  <path d="M0 642C100 614 192 628 296 646C406 666 502 634 610 632C730 630 824 660 936 654C1052 648 1168 624 1280 638V720H0Z" fill="#8e8e8e" opacity="0.85"/>
+  <path d="M0 682C104 656 196 670 300 684C412 700 510 674 624 676C744 678 848 702 964 696C1088 690 1188 666 1280 674V720H0Z" fill="url(#drift2)" opacity="0.95"/>
+  <path d="M0 682C104 656 196 670 300 684C412 700 510 674 624 676C744 678 848 702 964 696C1088 690 1188 666 1280 674" stroke="#f6f6f6" stroke-width="2" opacity="0.55"/>
+
+  <!-- Bright foreground drifts -->
+  <path d="M0 700C62 678 148 684 218 702C262 713 300 717 342 720H0Z" fill="url(#drift)"/>
+  <path d="M356 720C404 690 486 682 566 696C616 704 660 712 702 720Z" fill="#f7f7f7"/>
+  <path d="M790 720C842 694 930 686 1012 700C1096 714 1180 716 1280 706V720Z" fill="#f4f4f4"/>
+  <path d="M0 700C62 678 148 684 218 702" stroke="#ffffff" stroke-width="2.5" opacity="0.8"/>
+  <path d="M356 720C404 690 486 682 566 696" stroke="#ffffff" stroke-width="2.5" opacity="0.85"/>
+  <path d="M790 720C842 694 930 686 1012 700" stroke="#ffffff" stroke-width="2.5" opacity="0.8"/>
+
+  <!-- Baked-in snowflakes, animated flakes are layered on top in Godot -->
+  <g fill="#ffffff">
+    <circle cx="94" cy="78" r="2.1" opacity="0.8"/>
+    <circle cx="162" cy="188" r="1.4" opacity="0.55"/>
+    <circle cx="218" cy="294" r="2.8" opacity="0.9"/>
+    <circle cx="146" cy="372" r="1.2" opacity="0.45"/>
+    <circle cx="262" cy="424" r="2" opacity="0.7"/>
+    <circle cx="322" cy="154" r="1.6" opacity="0.6"/>
+    <circle cx="386" cy="256" r="2.4" opacity="0.85"/>
+    <circle cx="448" cy="84" r="1.3" opacity="0.5"/>
+    <circle cx="502" cy="324" r="2" opacity="0.75"/>
+    <circle cx="568" cy="198" r="1.1" opacity="0.4"/>
+    <circle cx="624" cy="286" r="2.6" opacity="0.9"/>
+    <circle cx="686" cy="132" r="1.5" opacity="0.6"/>
+    <circle cx="742" cy="342" r="2.2" opacity="0.8"/>
+    <circle cx="806" cy="228" r="1.3" opacity="0.5"/>
+    <circle cx="868" cy="96" r="2" opacity="0.7"/>
+    <circle cx="932" cy="302" r="1.7" opacity="0.65"/>
+    <circle cx="988" cy="186" r="2.5" opacity="0.85"/>
+    <circle cx="1054" cy="352" r="1.2" opacity="0.45"/>
+    <circle cx="1118" cy="262" r="2.1" opacity="0.8"/>
+    <circle cx="1186" cy="144" r="1.5" opacity="0.55"/>
+    <circle cx="1212" cy="398" r="2.3" opacity="0.75"/>
+    <circle cx="78" cy="516" r="1.8" opacity="0.65"/>
+    <circle cx="238" cy="548" r="2.6" opacity="0.85"/>
+    <circle cx="354" cy="492" r="1.3" opacity="0.5"/>
+    <circle cx="462" cy="566" r="2" opacity="0.7"/>
+    <circle cx="596" cy="478" r="1.6" opacity="0.6"/>
+    <circle cx="712" cy="556" r="2.4" opacity="0.8"/>
+    <circle cx="832" cy="494" r="1.2" opacity="0.45"/>
+    <circle cx="948" cy="568" r="2.1" opacity="0.75"/>
+    <circle cx="1078" cy="486" r="1.5" opacity="0.55"/>
+    <circle cx="1192" cy="552" r="2.8" opacity="0.9"/>
+    <circle cx="52" cy="228" r="1.1" opacity="0.4"/>
+    <circle cx="408" cy="402" r="1.9" opacity="0.7"/>
+    <circle cx="658" cy="404" r="1.2" opacity="0.45"/>
+    <circle cx="918" cy="426" r="1.8" opacity="0.65"/>
+    <circle cx="1148" cy="446" r="1.4" opacity="0.55"/>
+    <circle cx="286" cy="352" r="1.2" opacity="0.45"/>
+    <circle cx="760" cy="452" r="1.9" opacity="0.7"/>
+    <circle cx="1006" cy="392" r="1.1" opacity="0.4"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="120" cy="126" r="4.2" opacity="0.12"/>
+    <circle cx="418" cy="218" r="4.8" opacity="0.1"/>
+    <circle cx="792" cy="176" r="4.4" opacity="0.12"/>
+    <circle cx="1124" cy="318" r="5" opacity="0.1"/>
+    <circle cx="1016" cy="534" r="4.6" opacity="0.1"/>
+    <circle cx="542" cy="422" r="4.2" opacity="0.09"/>
+  </g>
+
+  <!-- Atmosphere -->
+  <rect width="1280" height="720" fill="url(#vignette)"/>
+  <rect width="1280" height="240" fill="url(#topfade)"/>
+  <rect width="1280" height="720" fill="url(#edges)" opacity="0.55"/>
+</svg>
