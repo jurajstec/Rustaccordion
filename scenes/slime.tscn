@@ -22,7 +22,7 @@ func _on_body_entered(body: Node2D):
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0dx5e"]
 size = Vector2(129.77235, 129.08)
 
-[node name="Slime" type="CharacterBody2D" unique_id=1055573765]
+[node name="Slime" type="CharacterBody2D" unique_id=1055573765 groups=["enemy"]]
 scale = Vector2(0.61646414, 0.5113108)
 collision_layer = 8
 script = ExtResource("1_n6pvg")

@@ -1,8 +1,11 @@
 
 extends CharacterBody2D
 
+@export var max_health = 1
 @export var speed:float = 60.0
 @export var patrol_distance:float = 150.0
+var health: float
+var displayed_health: float
 
 var start_position:float = 0.0
 var direction = 1
@@ -10,6 +13,7 @@ var direction = 1
 
 func _ready():
 	start_position = position.x
+	health = max_health
 
 
 func _process(delta):
