@@ -28,7 +28,11 @@ position = Vector2(0, -1)
 script = SubResource("GDScript_iywne")
 
 [node name="Player" parent="." unique_id=1498919203 instance=ExtResource("1_uwrxv")]
+<<<<<<< Updated upstream
 position = Vector2(-2, 5)
+=======
+position = Vector2(1, 0)
+>>>>>>> Stashed changes
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=961602275]
 position = Vector2(5, -60)

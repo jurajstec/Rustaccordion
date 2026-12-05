@@ -49,6 +49,7 @@ fill_mode = 3
 show_percentage = false
 
 [node name="Attack" type="Area2D" parent="." unique_id=811138358]
+collision_mask = 9
 script = ExtResource("3_qhqgy")
 attack_distance = 240
 attack_speed = 800
@@ -66,5 +67,9 @@ texture = ExtResource("1_3vyb7")
 
 [node name="Timer" type="Timer" parent="." unique_id=1189983310]
 
+<<<<<<< Updated upstream
 [connection signal="body_entered" from="Attack" to="." method="_on_body_entered"]
+=======
+[connection signal="body_entered" from="Attack" to="Attack" method="_on_attack_body_entered"]
+>>>>>>> Stashed changes
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

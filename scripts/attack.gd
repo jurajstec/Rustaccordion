@@ -46,9 +46,18 @@ func _physics_process(delta):
 			attacking = false
 			retracting = false
 			$CollisionShape2D.set_deferred("disabled", true)
+<<<<<<< Updated upstream
 
 
 func _on_body_entered(body: Node2D):
 	if attacking: 
 		if body.is_in_group("enemy"):
 			print("attacked enemy")
+=======
+			
+func _on_attack_body_entered(body: Node2D) -> void:
+	print("hello")
+	if attacking:
+		if body.is_in_group("enemy"):
+			print("attacked")
+>>>>>>> Stashed changes
